@@ -93,6 +93,384 @@
   },
   "history": [
     {
+      "id": "60f73099-7e65-43ef-a559-7f56698f3aa0",
+      "saved": "2026-11-29T09:10:43.429Z",
+      "data": {
+        "start": "2026-11-30",
+        "days": [
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Krémová šampiňónová",
+                "price": "",
+                "allergensReviewed": false,
+                "allergenVersion": 20
+              }
+            ],
+            "meals": [
+              {
+                "name": "Znojemská cigánska pečienka",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Mletý rezeň so syrom",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Zemiaková kaša",
+                  "Uhorka",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Čiernohorský rezeň",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Varené zemiaky",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Gulášová",
+                "price": "",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Pečené kuracie stehno",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Zemiaková kaša",
+                  "Uhorka",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Strapačky s kyslou kapustou a slaninou",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Gordon Blue",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Kapustová",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Chrenová omáčka",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Knedla",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Čiernohorský rezeň",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Palacinky s nutelou",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "4 ks",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Kurací vývar",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [
+                  9
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Záhorácky závitok",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Štuchané zemiaky s cibulkou",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Kuracie stripsy",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Vyprážaný syr",
+                "price": "6",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [
+                  1,
+                  3,
+                  7,
+                  10
+                ],
+                "sides": [
+                  "Opekané zemiaky",
+                  "Tatarská omáčka",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Držková",
+                "price": "",
+                "allergensReviewed": false,
+                "allergenVersion": 20
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Kurací plátok na syrovej omáčke",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Varené zemiaky",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Kuracie stripsy",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Čiernohorský rezeň",
+                "price": "6",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Šalát",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "297b2a49-ea5b-4a00-814d-553d92bcc852",
       "saved": "2026-11-22T16:01:48.418Z",
       "data": {
@@ -711,5 +1089,5 @@
     "phone": "0948505928",
     "footer": ""
   },
-  "publishedWeekId": "297b2a49-ea5b-4a00-814d-553d92bcc852"
+  "publishedWeekId": "60f73099-7e65-43ef-a559-7f56698f3aa0"
 }
