@@ -93,8 +93,8 @@
   },
   "history": [
     {
-      "id": "60f73099-7e65-43ef-a559-7f56698f3aa0",
-      "saved": "2026-11-29T09:10:43.429Z",
+      "id": "bfd01c9f-c9a9-4979-ba92-ed0535c7f709",
+      "saved": "2026-11-29T09:13:36.772Z",
       "data": {
         "start": "2026-11-30",
         "days": [
@@ -111,7 +111,7 @@
             "meals": [
               {
                 "name": "Znojemská cigánska pečienka",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -124,7 +124,7 @@
               },
               {
                 "name": "Mletý rezeň so syrom",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -137,7 +137,7 @@
               },
               {
                 "name": "Čiernohorský rezeň",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -164,7 +164,7 @@
             "meals": [
               {
                 "name": "Pečené kuracie stehno",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -177,7 +177,7 @@
               },
               {
                 "name": "Strapačky s kyslou kapustou a slaninou",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -190,7 +190,7 @@
               },
               {
                 "name": "Gordon Blue",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -217,7 +217,7 @@
             "meals": [
               {
                 "name": "Chrenová omáčka",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -230,7 +230,7 @@
               },
               {
                 "name": "Čiernohorský rezeň",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -243,7 +243,7 @@
               },
               {
                 "name": "Palacinky s nutelou",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -307,7 +307,7 @@
             "meals": [
               {
                 "name": "Záhorácky závitok",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -320,7 +320,7 @@
               },
               {
                 "name": "Kuracie stripsy",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -333,7 +333,7 @@
               },
               {
                 "name": "Vyprážaný syr",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": true,
                 "allergenVersion": 20,
                 "allergens": [
@@ -400,7 +400,7 @@
             "meals": [
               {
                 "name": "Kurací plátok na syrovej omáčke",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -413,7 +413,7 @@
               },
               {
                 "name": "Kuracie stripsy",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -426,7 +426,7 @@
               },
               {
                 "name": "Čiernohorský rezeň",
-                "price": "6",
+                "price": "7",
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
@@ -1089,5 +1089,5 @@
     "phone": "0948505928",
     "footer": ""
   },
-  "publishedWeekId": "60f73099-7e65-43ef-a559-7f56698f3aa0"
+  "publishedWeekId": "bfd01c9f-c9a9-4979-ba92-ed0535c7f709"
 }
