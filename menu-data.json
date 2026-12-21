@@ -122,8 +122,8 @@
   },
   "history": [
     {
-      "id": "9a84b784-8424-4247-97e8-970cc1c4e7bc",
-      "saved": "2026-12-21T08:53:29.647Z",
+      "id": "ba65e706-2911-4462-8d2b-c8f90a1a8da1",
+      "saved": "2026-12-21T19:42:27.385Z",
       "data": {
         "start": "2026-12-21",
         "days": [
@@ -244,11 +244,11 @@
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
-                  "",
-                  "",
-                  "",
-                  "",
-                  ""
+                  "Baranie rohy",
+                  "Feferónka",
+                  "Šunka",
+                  "Slanina",
+                  "Eidam"
                 ]
               },
               {
@@ -257,22 +257,24 @@
                 "allergensReviewed": false,
                 "allergenVersion": 20,
                 "sides": [
-                  "",
-                  "",
-                  "",
+                  "Eidam",
+                  "Niva",
+                  "Údený syr",
                   "",
                   ""
                 ]
               },
               {
-                "name": "",
-                "price": "",
-                "allergensReviewed": true,
+                "name": "Vyprážaný bravčový rezeň",
+                "price": "7",
+                "allergensReviewed": false,
                 "allergenVersion": 20,
-                "allergens": [],
+                "allergens": [
+                  1
+                ],
                 "sides": [
-                  "",
-                  "",
+                  "Ryža",
+                  "Uhorka",
                   "",
                   "",
                   ""
@@ -2480,5 +2482,5 @@
     "phone": "0948505928",
     "footer": ""
   },
-  "publishedWeekId": "9a84b784-8424-4247-97e8-970cc1c4e7bc"
+  "publishedWeekId": "ba65e706-2911-4462-8d2b-c8f90a1a8da1"
 }
