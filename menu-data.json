@@ -121,6 +121,467 @@
   },
   "history": [
     {
+      "id": "9a84b784-8424-4247-97e8-970cc1c4e7bc",
+      "saved": "2026-12-21T08:53:29.647Z",
+      "data": {
+        "start": "2026-12-21",
+        "days": [
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Kurací vývar",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [
+                  9
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Pečené mäso",
+                "price": "7",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Zemiaková kaša",
+                  "Grilovaná zelenina na mede",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Belohorský rezeň",
+                "price": "7",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Ryža",
+                  "Uhorka",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Vyprážaný syr",
+                "price": "7",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Hranolky",
+                  "Tatarská omáčka",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Kurací vývar",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [
+                  9
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Pizza Siciliana",
+                "price": "8",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "Pizza syrová",
+                "price": "8",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "open",
+            "soups": [
+              {
+                "name": "Kapustnica",
+                "price": "",
+                "allergensReviewed": false,
+                "allergenVersion": 20
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "Vyprážané filety z heika",
+                "price": "7",
+                "allergensReviewed": false,
+                "allergenVersion": 20,
+                "sides": [
+                  "Majonézový šalát",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "holiday",
+            "soups": [
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "status": "holiday",
+            "soups": [
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": []
+              }
+            ],
+            "meals": [
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "",
+                "price": "",
+                "allergensReviewed": true,
+                "allergenVersion": 20,
+                "allergens": [],
+                "sides": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "0e436896-9263-4ed5-a5d4-e390a4a0f3a3",
       "saved": "2026-12-13T17:00:39.794Z",
       "data": {
@@ -2018,5 +2479,5 @@
     "phone": "0948505928",
     "footer": ""
   },
-  "publishedWeekId": "0e436896-9263-4ed5-a5d4-e390a4a0f3a3"
+  "publishedWeekId": "9a84b784-8424-4247-97e8-970cc1c4e7bc"
 }
