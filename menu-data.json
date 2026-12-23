@@ -122,8 +122,8 @@
   },
   "history": [
     {
-      "id": "ba65e706-2911-4462-8d2b-c8f90a1a8da1",
-      "saved": "2026-12-21T19:42:27.385Z",
+      "id": "89f2fc5b-6b76-4e66-a704-edf78ac56f46",
+      "saved": "2026-12-23T09:00:29.094Z",
       "data": {
         "start": "2026-12-21",
         "days": [
@@ -342,13 +342,12 @@
                 ]
               },
               {
-                "name": "",
-                "price": "",
-                "allergensReviewed": true,
+                "name": "Vyprážaný bravčový rezeň",
+                "price": "7",
+                "allergensReviewed": false,
                 "allergenVersion": 20,
-                "allergens": [],
                 "sides": [
-                  "",
+                  "Majonézový šalát",
                   "",
                   "",
                   "",
@@ -2482,5 +2481,5 @@
     "phone": "0948505928",
     "footer": ""
   },
-  "publishedWeekId": "ba65e706-2911-4462-8d2b-c8f90a1a8da1"
+  "publishedWeekId": "89f2fc5b-6b76-4e66-a704-edf78ac56f46"
 }
